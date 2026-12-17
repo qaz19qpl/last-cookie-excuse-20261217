@@ -15,4 +15,4 @@ python3 -P -s main.py
 cat /output/entry.txt
 ```
 
-`main.py` is deterministic: every run writes the same 107-character line to `/output/entry.txt`. No dependencies, no network, no secrets.
+`main.py` is deterministic: every run writes the same 107-character line to `/output/entry.txt`, with no dependencies and no network access.
